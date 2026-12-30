@@ -1,0 +1,120 @@
+nano app/page.tsx
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+export default function Home() {
+  return (
+    <main className="min-h-screen bg-slate-950 text-white">
+      <nav cla
+      ssName="flex items-center justify-between px-8 py-6">
+        <h1 classN
+        ame="text-2xl font-bold text-pink-400">
+          My Website
+        </h1>
+        <div className="flex gap-5 text-sm">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <section
+        id="home"
+        className="flex min-h-[75vh] flex-col items-center justify-center px-6 text-center"
+      >
+        <p className="mb-4 text-pink-400">
+          WELCOME TO MY WEBSITE
+        </p>
+
+        <h2 className="max-w-3xl text-5xl font-extrabold leading-tight md:text-7xl">
+          Create Your Own
+          <span className="text-pink-400"> Beautiful </span>
+          World
+        </h2>
+
+        <p className="mt-6 max-w-xl text-lg text-slate-300">
+          Welcome to my creative space.
+          Explore, learn and discover something amazing.
+        </p>
+
+        <a
+          href="#about"
+          className="mt-8 rounded-full bg-pink-500 px-8 py-3 font-semibold hover:bg-pink-600"
+        >
+          Explore More
+        </a>
+      </section>
+
+      <section id="about" className="bg-slate-900 px-8 py-20 text-center">
+        <h2 className="text-3xl font-bold text-pink-400">
+          About Us
+        </h2>
+        <p className="mx-auto mt-5 max-w-2xl text-slate-300">
+          This website is created with creativity,
+          passion and modern web technology.
+          Our goal is to learn and share new ideas.
+        </p>
+      </section>
+
+      <section id="services" className="px-8 py-20 text-center">
+        <h2 className="mb-10 text-3xl font-bold">
+          Our Services
+        </h2>
+
+        <div className="mx-auto grid max-w-4xl gap-6 md:grid-cols-3">
+          {[
+            ["💻", "Web Design"],
+            ["🎨", "Creativity"],
+            ["📚", "Learning"],
+          ].map(([icon, title]) => (
+            <div
+              key={title}
+              className="rounded-2xl border border-slate-700 bg-slate-900 p-8"
+            >
+              <div className="text-4xl">{icon}</div>
+              <h3 className="mt-4 text-xl font-bold text-pink-400">
+                {title}
+              </h3>
+              <p className="mt-3 text-slate-300">
+                Explore new ideas and improve your skills.
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="contact" className="bg-slate-900 px-8 py-16 text-center">
+        <h2 className="text-3xl font-bold text-pink-400">
+          Contact Us
+        </h2>
+        <p className="mt-4 text-slate-300">
+          Thank you for visiting our website!
+        </p>
+        <p className="mt-5">Email: example@gmail.com</p>
+      </section>
+
+      <footer className="border-t border-slate-800 py-6 text-center text-slate-400">
+        © 2026 My Website. All Rights Reserved.
+      </footer>
+    </main>
+  );
+}
+
+
+
